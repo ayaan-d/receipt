@@ -10,6 +10,7 @@
   <h3 align="center">ReceiptIt</h3>
 
   <p align="center">
+    made pre-AI :O
     A user metrics dashboard leveraging OCR models to automate receipt scanning to track financial behaviour, decisions, and improve budgeting.
     <br />
   </p>
